@@ -233,7 +233,7 @@ a{color:inherit}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;
 @media(prefers-color-scheme:light){:root:not([data-theme=dark]) .hb:hover{color:#fff}}
 .ctas .disc{line-height:1.45}
 /* V3: 통계 박스와 같은 결의 한 덩어리 3칸 바 */
-.hbseg{grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.hbseg{grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .hbseg .hb{border:0;background:var(--panel);min-height:48px}
 .hbseg .hb-x{box-shadow:inset 0 2px 0 var(--amber)}.hbseg .hb-b{box-shadow:inset 0 2px 0 var(--cyan)}.hbseg .hb-f{box-shadow:inset 0 2px 0 var(--green)}
 .hbseg .hb:focus-visible{outline-offset:-3px}
